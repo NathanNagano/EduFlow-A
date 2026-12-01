@@ -2,7 +2,7 @@
 > **Disciplina:** Design de Interação e Interface (UX/UI) — **UniFECAF**  
 > **Tema:** Solução Digital para Startup com Inteligência Artificial  
 > **Resolução Base:** 390 x 844 px (Margens laterais de 24 px — Wireframe Oficial UniFECAF)  
-> **Link do Protótipo no Figma:** *(Insira aqui o link público gerado no Figma com permissão "Anyone with the link can view")*
+> **Link do Protótipo no Figma:** *[(https://www.figma.com/proto/7nUc56woproeDJYiyTxvAi/Sem-t%C3%ADtulo?node-id=0-1&t=0KHy3vZDnov8B7iH-1)*
 
 ---
 
